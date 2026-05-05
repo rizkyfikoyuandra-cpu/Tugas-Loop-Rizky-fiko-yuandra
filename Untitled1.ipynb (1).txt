@@ -1,0 +1,155 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": []
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "code",
+      "execution_count": null,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eZBxpDsKUQ0M",
+        "outputId": "bd3ae443-c8ca-43fb-cffa-636db370f106"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "The count is:  0\n",
+            "The count is:  1\n",
+            "The count is:  2\n",
+            "The count is:  3\n",
+            "The count is:  4\n",
+            "The count is:  5\n",
+            "The count is:  6\n",
+            "The count is:  7\n",
+            "The count is:  8\n",
+            "Good bye!\n"
+          ]
+        }
+      ],
+      "source": [
+        "# ini contoh while loop\n",
+        "count = 0\n",
+        "while (count < 9):\n",
+        "  print (\"The count is: \", count)\n",
+        "  count = count + 1\n",
+        "\n",
+        "print (\"Good bye!\")"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "#contoh pengulangan for sederhana\n",
+        "angka = [1,2,3,4,5]\n",
+        "for x in angka:\n",
+        "  print(x)\n",
+        "\n",
+        "#contoh pengulangan for\n",
+        "buah = [\"nanas\", \"apel\", \"jeruk\"]\n",
+        "for makanan in buah:\n",
+        "  print (\"Saya suka makan\",makanan)"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "jAvz55PPUjcd",
+        "outputId": "fc234d8c-80ba-4ab8-bce6-2f37f43603b1"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "1\n",
+            "2\n",
+            "3\n",
+            "4\n",
+            "5\n",
+            "Saya suka makan nanas\n",
+            "Saya suka makan apel\n",
+            "Saya suka makan jeruk\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "i = 2\n",
+        "while i < 100:\n",
+        "    j = 2\n",
+        "    while j <= (i / j):\n",
+        "        if not (i % j):\n",
+        "            break\n",
+        "        j = j + 1\n",
+        "\n",
+        "    if j > (i / j):\n",
+        "        print(i, \"is prime\")\n",
+        "\n",
+        "    i = i + 1\n",
+        "\n",
+        "print(\"Good bye!\")"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "UCtdc0PDVd6p",
+        "outputId": "487320cb-3f8c-4890-8747-119de6c407bb"
+      },
+      "execution_count": null,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "2 is prime\n",
+            "3 is prime\n",
+            "5 is prime\n",
+            "7 is prime\n",
+            "11 is prime\n",
+            "13 is prime\n",
+            "17 is prime\n",
+            "19 is prime\n",
+            "23 is prime\n",
+            "29 is prime\n",
+            "31 is prime\n",
+            "37 is prime\n",
+            "41 is prime\n",
+            "43 is prime\n",
+            "47 is prime\n",
+            "53 is prime\n",
+            "59 is prime\n",
+            "61 is prime\n",
+            "67 is prime\n",
+            "71 is prime\n",
+            "73 is prime\n",
+            "79 is prime\n",
+            "83 is prime\n",
+            "89 is prime\n",
+            "97 is prime\n",
+            "Good bye!\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
